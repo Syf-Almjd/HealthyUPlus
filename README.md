@@ -17,7 +17,7 @@ The prototype combines a **BMI calculator** with food-calorie browsing screens. 
 ## Features
 
 - **BMI calculator** - height (cm) and weight (kg) input, `BMI = weight / height^2 * 10000`, result shown with an illustration for the category.
-- **BMI category bands** - thresholds at 18.5, 22.9, 24.9 and 29.9 (tighter than the standard WHO cut-offs, in the spirit of Asian-population guidance), each with its own advice text and three external reading links (opened with `url_launcher`).
+- **BMI category bands** - thresholds at 18.5, 22.9, 24.9 and 29.9, each with its own advice text and three external reading links (opened with `url_launcher`).
 - **Food and calorie cards** - a home feed of dishes with a details screen (nutrition panels, hero transitions). Content is placeholder data.
 - **Bottom navigation** with Home, BMI and Profile tabs. The Profile tab is a stub.
 - **Firebase initialisation** (`firebase_core`, `cloud_firestore`, `firebase_database`) wired in for backend experiments; no production data model is implemented.
